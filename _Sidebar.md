@@ -1,4 +1,4 @@
-[**Home**](https://github.com/werwolf2303/SpotifyXP/wiki) 
+[**Home**](https://github.com/werwolf2303/JavaSetupTool/wiki) 
 
 **Getting Started**
 - [**Usage**](Usage)
