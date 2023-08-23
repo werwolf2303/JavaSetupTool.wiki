@@ -8,7 +8,7 @@
 - [**AcceptComponent**](DocAcceptComponent)
 - [**CanvasComponent**](DocCanvasComponent)
 - [**CustomComponent**](DocCustomComponent)
-- [**FeatureSelectionComponent**](FeatureSelectionComponent)
+- [**FeatureSelectionComponent**](DocFeatureSelectionComponent)
 - [**HTMLComponent**](DocHTMLComponent)
 - [**InstallProgressComponent**](DocInstallProgressComponent)
 - [**SetupTypeComponent**](DocSetupTypeComponent)
